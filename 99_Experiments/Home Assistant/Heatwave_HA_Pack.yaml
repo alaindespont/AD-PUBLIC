@@ -1,4 +1,6 @@
-// This is given as is. Please backup your HA before trying to implement this and ask your fellow AI to implement it.
+// This is given as is. 
+Please backup your HA before trying to implement this and ask your fellow AI to implement it.
+Find below the card ready to past into your view (markdwown cards and gauge cards) that work with the below YAML.
 
 
 // MARKDOWN CARD - Delta temperatures
@@ -20,6 +22,9 @@
   You can open the windows now
   {% else %}  In {{ (eta_window // 60) | int }}h{{ "%02d" | format((eta_window % 60) | int) }}, around {{ (now() + timedelta(minutes=eta_window)).strftime('%H:%M') }}
   {% endif %}
+
+
+
 
 //GAUGE CARD
 type: gauge
@@ -43,6 +48,8 @@ segments:
 grid_options:
   columns: 9
   rows: auto
+
+
 
 
 //MARKDOWN CARD - Wet bulb
@@ -71,6 +78,9 @@ grid_options:
   | Sensor | Temperature | Humidity | Wet Bulb |
   |---|---:|---:|---:|
   | Indoor | {{ temp }} °C | {{ humidity }} % | **{{ wb_state }} °C** |
+
+
+
 
 
 ###############################################################################

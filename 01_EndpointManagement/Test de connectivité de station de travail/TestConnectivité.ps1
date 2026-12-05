@@ -80,7 +80,7 @@ write-host -ForegroundColor Yellow "DIAGNOSTIQUE"
 ""
 
 
-$isdomain = if($domainname -ne "WORKGROUP")
+$isdomain = if($domainename -ne "WORKGROUP")
 {write-host -ForegroundColor Yellow "L'ordinateur n'est pas membre d'un domaine Active Directory"}
 else
 {write-host -ForegroundColor Green "L'ordinateur est membre du domaine" $domainename}

@@ -5,6 +5,7 @@ Historical Windows PowerShell inventory script, last updated on 6 February 2021.
 ## Purpose and output
 
 The script reads the 32-bit and 64-bit uninstall registry locations under `HKLM`, exports software information and separates Microsoft and non-Microsoft entries into `ProgrammesWindows.csv` and `ProgrammesPasWindows.csv` beside the script. Temporary CSV files are removed at the end.
+The two CSV files can overlap because the filters inspect all property values and use different matching rules. 
 
 ## Requirements and limits
 

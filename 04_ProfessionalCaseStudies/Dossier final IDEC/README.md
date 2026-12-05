@@ -8,8 +8,11 @@ The report covers requirements, alternatives and design decisions, an infrastruc
 
 The report describes a three-server SQL Server solution and its implementation in the project scenario. The academic context should be retained when interpreting the responsibilities and results described in the document.
 
+The diploma report compares on-premises, hybrid and cloud options and explains the three-server design selected under the on-premises constraint (pp. 5–7). 
+
 ## Documentation
 
-- [Original final report](./DESPONT_Alain_DossierFinal2021.pdf).
+* [Original final report](./DESPONT_Alain_DossierFinal2021.pdf).
 
 The report is preserved as a historical deliverable. Its constraints, alternatives and diagrams are part of the evidence of the design work performed at that time.
+
